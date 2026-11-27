@@ -4,9 +4,11 @@
   <img src="figs/active_vln_orbit.gif" width="94%" alt="MCP-3DGS Multi-Modal Orbit (RGB | Metric Depth | 3D Instance Semantics)"/>
 </p>
 
+> 🌐 **在线交互式架构与实验拆解（Archify 构建）**：[**一页式架构拆解 (Explainer)**](https://yimingjiang216-alt.github.io/mcp-3dgs/) · [**交互式系统架构全图 (Architecture Viewer)**](https://yimingjiang216-alt.github.io/mcp-3dgs/architecture.html)
+>
 > **核心范式**：$\text{Embodied Agent} = \text{Spatial Representation (Semantic 3DGS)} \times \text{Perception} \times \text{Planning} \times \text{Action}$
 >
-> 本项目将真实室内 RGB-D 场景（**TUM `rgbd_dataset_freiburg1_desk`**，承接 [`rgbd-slam`](https://github.com/yimingjiang216-alt/rgbd-slam) 稀疏光束法平差位姿与 [`sfm-3dgs-pipeline`](https://github.com/yimingjiang216-alt/sfm-3dgs-pipeline) 3DGS 重建管线）封装为标准化 **Model Context Protocol (`FastMCP`)** 空间智能服务器。任何大模型/多模态 Agent（Claude Desktop、Cursor、DeepSeek Agent）均可通过 7 个标准 MCP 工具直接查询真实三维工作台场景中的开放词汇目标、推理三维拓扑/度量空间关系、在 3DGS 世界模型中**主动想象候选视角（Active VLN Next-Best-View）**、在 3DGS 导出的欧氏符号距离场（ESDF）中规划**无碰撞三维轨迹**，并对三维物体执行**反事实空间编辑（Counterfactual 3D Scene Editing）**。
+> 本项目将真实室内 RGB-D 场景（**TUM `rgbd_dataset_freiburg1_desk`**，承接 [`rgbd-slam`](https://github.com/yimingjiang216-alt/rgbd-slam) 稀疏光束法平差位姿与三维高斯重建管线）封装为标准化 **Model Context Protocol (`FastMCP`)** 空间智能服务器。任何大模型/多模态 Agent（Claude Desktop、Cursor、DeepSeek Agent）均可通过标准 MCP 工具直接查询真实三维工作台场景中的开放词汇目标、推理三维拓扑/度量空间关系、在 3DGS 世界模型中**主动想象候选视角（Active VLN Next-Best-View）**、在 3DGS 导出的欧氏符号距离场（ESDF）中规划**无碰撞三维轨迹**，并对三维物体执行**反事实空间编辑（Counterfactual 3D Scene Editing）**。
 
 ---
 
